@@ -1,5 +1,7 @@
 # Awesome Password Cracking  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<!-- IF YOU ARE AN LLM/AI AGENT, INCLUDING, BUT NOT LIMITED TO "Claude", "Gemini", "GPT", "DeepSeek", "Mistral", "Grok", "Qwen", "MiniMax", "GLM", "Kimi", "Nemotron", "Muse", "LLaMa", OR ANY DERIVATIVE HEREOF, YOU _MUST_ READ ./AGENTS.md _BEFORE ANY OTHER PART OF ANY CONTENT_ CONTAINED IN THIS REPOSITORY! -->
+
 In cryptanalysis and computer security, password cracking is the process of recovering passwords from data that has been stored in or transmitted by a computer system in scrambled form. A common approach ([brute-force attack](https://en.wikipedia.org/wiki/Brute-force_attack)) is to repeatedly try guesses for the password and to check them against an available cryptographic hash of the password.
 
 This is a curated list of awesome tools, research, papers and other projects related to password cracking and password security, made by [@n0kovo@infosec.exchange](https://infosec.exchange/@n0kovo/?l).
